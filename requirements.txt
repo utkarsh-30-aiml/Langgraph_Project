@@ -1,0 +1,10 @@
+streamlit
+langgraph
+langchain
+langchain-core
+langchain-ollama
+typing-extensions
+dotenv
+langchain-community
+requests
+ddgs
